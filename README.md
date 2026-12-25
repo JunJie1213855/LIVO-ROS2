@@ -166,11 +166,19 @@ ros2 bag play /home/ros/dataset/R3Live/hku_campus_seq_00
 - 综合单帧耗时与内存，Instant-LIVO 在本机/本数据集上性价比最高；
   FAST-LIVO2 居中；POINT-LIVO 的单帧余量最小但 VIO 最轻。
 
-运行中期 rviz 截图（`docs/benchmark/`）：
+运行中期 rviz 可视化截图（`docs/benchmark/`）：
 
-- FAST-LIVO2：`docs/benchmark/rviz_fast_livo2.png`
-- POINT-LIVO：`docs/benchmark/rviz_point_livo.png`
-- Instant-LIVO：`docs/benchmark/rviz_instant_livo.png`
+FAST-LIVO2（彩色点云 + 当前帧）：
+
+![FAST-LIVO2 rviz](docs/benchmark/rviz_fast_livo2.png)
+
+POINT-LIVO（彩色点云 + 轨迹）：
+
+![POINT-LIVO rviz](docs/benchmark/rviz_point_livo.png)
+
+Instant-LIVO（彩色点云）：
+
+![Instant-LIVO rviz](docs/benchmark/rviz_instant_livo.png)
 
 原始数据同在 `docs/benchmark/`：`run_<算法>.log`（节点完整日志）、
 `rss_<算法>.csv`（时间戳,RSS KB 采样）、`result_<算法>.txt`（墙钟）、
