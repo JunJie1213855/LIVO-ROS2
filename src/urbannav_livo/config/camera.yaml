@@ -1,0 +1,16 @@
+# UrbanNav-HK-Data20200314 official published calibration; point times are estimated.
+/**:
+  ros__parameters:
+    camera:
+      cam_model: Pinhole
+      cam_width: 960
+      cam_height: 600
+      scale: 1.0
+      cam_fx: 543.0804495
+      cam_fy: 545.1214815
+      cam_cx: 470.033751
+      cam_cy: 293.3700385
+      cam_d0: -0.109203
+      cam_d1: 0.063536
+      cam_d2: -0.003427
+      cam_d3: -0.000629

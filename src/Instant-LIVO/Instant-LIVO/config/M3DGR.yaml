@@ -1,0 +1,96 @@
+/**:
+  ros__parameters:
+    # ==========================================================================
+    # Instant-LIVO / M3DGR Varying-illu01（Livox Avia + Realsense D435i）
+    # 外参 Rcl/Pcl 为 lidar->camera（取自 M3DGR calibration.md 的 avia->camera）。
+    # 在线模式：bag_enable=false，配合 ros2 bag play + 图像 republish。
+    # ==========================================================================
+    common:
+      bag_enable: false
+      bag_path: ""
+      img_topic: "/camera/color/image_raw"
+      lid_topic: "/livox/avia/lidar"
+      imu_topic: "/livox/avia/imu"
+      img_en: 1
+      lidar_en: 1
+      ros_driver_bug_fix: false
+
+    extrin_calib:
+      extrinsic_T: [0.04165, 0.02326, -0.0284]
+      extrinsic_R: [1, 0, 0, 0, 1, 0, 0, 0, 1]
+      Rcl: [0.0210767, -0.999397, -0.0275965,
+            -0.0038717, 0.0275209, -0.999614,
+            0.99977, 0.0211754, -0.0032894]
+      Pcl: [0.0178448, 0.0894589, 0.161556]
+
+    time_offset:
+      imu_time_offset: 0.0
+      img_time_offset: 0.0
+      exposure_time_init: 0.0
+
+    preprocess:
+      hilti_en: false
+      point_filter_num: 1
+      filter_size_surf: 0.3
+      lidar_type: 1              # Livox Avia
+      scan_line: 6
+      blind: 0.8
+
+    vio:
+      reference_max_age: 8
+      visual_voxel_size: 0.5
+      max_iterations: 5
+      outlier_threshold: 1000
+      img_point_cov: 100
+      patch_size: 8
+      patch_pyrimid_level: 4
+      normal_en: true
+      raycast_en: false
+      inverse_composition_en: false
+      exposure_estimate_en: true
+      inv_expo_cov: 0.1
+
+    imu:
+      imu_en: true
+      imu_int_frame: 30
+      acc_cov: 0.5
+      gyr_cov: 0.3
+      b_acc_cov: 0.0001
+      b_gyr_cov: 0.0001
+
+    lio:
+      max_iterations: 5
+      dept_err: 0.02
+      beam_err: 0.05
+      variance_floor: 0.001
+      min_eigen_value: 0.0025
+
+    map:
+      resolution: 0.4
+      capacity: 100000000
+
+    uav:
+      imu_rate_odom: false
+      gravity_align_en: false
+
+    publish:
+      dense_map_en: true
+      pub_effect_point_en: false
+      pub_plane_en: false
+      pub_scan_num: 1
+      blind_rgb_points: 0.0
+
+    evo:
+      seq_name: "Varying-illu01"
+      pose_output_en: false
+
+    pcd_save:
+      pcd_save_en: false
+      type: 0
+      colmap_output_en: false
+      filter_size_pcd: 0.15
+      interval: -1
+
+    image_save:
+      img_save_en: false
+      interval: 1

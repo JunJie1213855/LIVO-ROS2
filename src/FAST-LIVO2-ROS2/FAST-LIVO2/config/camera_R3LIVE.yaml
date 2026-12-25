@@ -1,0 +1,17 @@
+/**:
+  ros__parameters:
+    camera:
+      cam_model: Pinhole
+      # R3LIVE 手持相机，1280x1024 全分辨率（image_downsample_ratio=1）
+      cam_width: 1280
+      cam_height: 1024
+      scale: 1.0
+      cam_fx: 863.4241
+      cam_fy: 863.4171
+      cam_cx: 640.6808
+      cam_cy: 518.3392
+      # k1, k2, p1, p2（R3LIVE 五参中的前四参，k3 舍弃）
+      cam_d0: -0.1080
+      cam_d1: 0.1050
+      cam_d2: -0.00012872
+      cam_d3: 0.000057923

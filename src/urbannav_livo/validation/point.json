@@ -1,0 +1,16 @@
+{
+  "algorithm": "point",
+  "adapted_scans": 100,
+  "odom_messages": 93,
+  "cloud_messages": 93,
+  "rgb_debug_images": 93,
+  "first_odom_stamp": 1584175536.683438,
+  "last_odom_stamp": 1584175545.88434,
+  "last_position": [
+    -0.003413695081023631,
+    -0.002196726376286417,
+    -0.00028300292692967204
+  ],
+  "clean_shutdown": true,
+  "rate": 0.5
+}

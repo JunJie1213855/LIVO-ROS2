@@ -1,0 +1,30 @@
+# ---- colcon 构建产物 ----
+build/
+install/
+log/
+
+# ---- 运行输出 ----
+output/
+*.pcd
+*.ply
+*.log
+
+# ---- 算法包内运行期日志目录 ----
+Log/
+
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+
+# ---- 编辑器 ----
+.vscode/
+.idea/
+
+# ---- rviz 备份文件 ----
+*.rviz~
+*.rviz.bak
+
+# ---- 密钥：严禁入库 ----
+src/FAST-LIVO2-ROS2/FAST-LIVO2/maviss
+src/FAST-LIVO2-ROS2/FAST-LIVO2/maviss.pub

@@ -1,0 +1,9 @@
+{
+  "algorithm": "fast",
+  "rate": 0.5,
+  "adapted_scans": 99,
+  "odom_messages": 94,
+  "cloud_messages": 94,
+  "rgb_debug_images": 93,
+  "clean_shutdown": true
+}

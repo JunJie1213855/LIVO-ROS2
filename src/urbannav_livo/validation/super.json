@@ -1,0 +1,20 @@
+{
+  "algorithm": "super",
+  "adapted_scans": 97,
+  "odom_messages": 80,
+  "cloud_messages": 77,
+  "rgb_debug_images": 0,
+  "first_odom_stamp": 1584175536.773868,
+  "last_odom_stamp": 1584175545.78388,
+  "last_position": [
+    -0.0012679381761699915,
+    0.00473010865971446,
+    0.0010652715573087335
+  ],
+  "clean_shutdown": true,
+  "rate": 0.5,
+  "visual_updates_applied": 56,
+  "saved_pose_rows": 82,
+  "colored_points": 974698,
+  "complete": true
+}

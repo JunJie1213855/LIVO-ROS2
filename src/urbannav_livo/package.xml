@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>urbannav_livo</name><version>0.1.0</version>
+  <description>Common UrbanNav 20200314 input adapter and FAST/POINT/Super-LIVO launches.</description>
+  <maintainer email="ros@example.com">ros</maintainer><license>MIT</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>rclpy</exec_depend><exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>python3-opencv</exec_depend><exec_depend>python3-numpy</exec_depend>
+  <exec_depend>ament_index_python</exec_depend><exec_depend>launch_ros</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>
