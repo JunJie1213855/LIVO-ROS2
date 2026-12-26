@@ -1,0 +1,10 @@
+{
+  "sa_joint_update_ms": 1576.2769999999998,
+  "lvi_logged_mapping_ms": 43.42,
+  "lvi_vins_reboots": 5,
+  "pa_tracking_lost_events": 170,
+  "pa_mean_tracking_ms": 93.34480224719101,
+  "se3_mean_register_frame_ms": 197.92033144806013,
+  "se3_epochs_with_visual_tracks": 3030,
+  "se3_epochs": 3033
+}

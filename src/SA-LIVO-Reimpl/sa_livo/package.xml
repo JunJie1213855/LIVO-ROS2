@@ -1,0 +1,66 @@
+<?xml version="1.0"?>
+<!-- Modified for ROS 2; immediate source: integralrobotics/FAST-LIVO2
+     commit d4ad051 (2025-04-09). Further modified for this reproduction by
+     Huashuijingying, 2026-08. -->
+<package format="3">
+  <name>sa_livo</name>
+  <version>0.0.0</version>
+
+  <description>
+    An independent ROS 2 reproduction of SA-LIVO, including modified
+    FAST-LIVO2 code and new subspace-aware fusion modules. This is not the
+    SA-LIVO authors' official implementation.
+  </description>
+
+  <maintainer email="1098763683@qq.com">Huashuijingying</maintainer>
+
+  <license>GPL-2.0-only</license>
+
+  <url type="repository">https://github.com/Huashuijingying/SA-LIVO-Reimpl</url>
+  <url type="bugtracker">https://github.com/Huashuijingying/SA-LIVO-Reimpl/issues</url>
+
+  <author email="1098763683@qq.com">Huashuijingying</author>
+  <author>FAST-LIVO2 and FAST-LIVO2 ROS2 contributors</author>
+  
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <build_depend>rclcpp</build_depend>
+  <build_depend>rclpy</build_depend>
+  <build_depend>sensor_msgs</build_depend>
+  <build_depend>geometry_msgs</build_depend>
+  <build_depend>visualization_msgs</build_depend>
+  <build_depend>nav_msgs</build_depend>
+  <build_depend>std_msgs</build_depend>
+  <build_depend>tf2_ros</build_depend>
+  <build_depend>pcl_ros</build_depend>
+  <build_depend>pcl_conversions</build_depend>
+  <build_depend>livox_ros_driver2</build_depend>
+  <build_depend>vikit_common</build_depend>
+  <build_depend>vikit_ros</build_depend>
+  <build_depend>cv_bridge</build_depend>
+  <build_depend>image_transport</build_depend>
+  <build_depend>libopencv-dev</build_depend>
+
+  <exec_depend>cv_bridge</exec_depend>
+  <exec_depend>image_transport</exec_depend>
+  <exec_depend>libopencv-dev</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+
+  <depend>rosbag2_cpp</depend>
+  <depend>rosbag2_storage</depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>ament_index_python</exec_depend>
+  <exec_depend>compressed_image_transport</exec_depend>
+
+  <member_of_group>rosidl_interface_packages</member_of_group>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+    <!-- https://github.com/ros-perception/image_transport_tutorials/blob/humble/package.xml -->
+    <!-- <image_transport plugin="${prefix}/resized_plugins.xml"/> -->
+  </export>
+</package>

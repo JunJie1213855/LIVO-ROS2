@@ -1,56 +1,61 @@
 Panels:
-  - Class: rviz_common/Displays
-    Name: Displays
-  - Class: rviz_common/Views
-    Name: Views
+- Class: rviz_common/Displays
+  Name: Displays
+- Class: rviz_common/Views
+  Name: Views
 Visualization Manager:
-  Class: ""
+  Class: ''
   Global Options:
     Background Color: 30; 30; 30
     Fixed Frame: camera_init
     Frame Rate: 30
   Displays:
-    - Class: rviz_default_plugins/Grid
-      Name: Grid
-      Enabled: true
-      Cell Size: 1
-      Plane Cell Count: 20
-    - Class: rviz_default_plugins/PointCloud2
-      Name: Registered cloud
-      Enabled: true
-      Topic:
-        Value: /cloud_registered
-        Reliability Policy: Reliable
-        Durability Policy: Volatile
-        History Policy: Keep Last
-        Depth: 10
-      Style: Points
-      Size (Pixels): 2
-      Color Transformer: RGB8
-      Decay Time: 30
-    - Class: rviz_default_plugins/Path
-      Name: Path
-      Enabled: true
-      Topic:
-        Value: /path
-        Reliability Policy: Reliable
-        Durability Policy: Volatile
-        Depth: 10
-      Line Style: Lines
-      Line Width: 0.03
-    - Class: rviz_default_plugins/TF
-      Name: TF
-      Enabled: true
+  - Class: rviz_default_plugins/Grid
+    Name: Grid
+    Enabled: true
+    Cell Size: 1
+    Plane Cell Count: 20
+  - Class: rviz_default_plugins/PointCloud2
+    Name: Registered cloud
+    Enabled: true
+    Topic:
+      Value: /cloud_registered
+      Reliability Policy: Reliable
+      Durability Policy: Volatile
+      History Policy: Keep Last
+      Depth: 10
+    Style: Points
+    Size (Pixels): 2
+    Color Transformer: RGB8
+    Decay Time: 30
+  - Class: rviz_default_plugins/Path
+    Name: Path
+    Enabled: true
+    Topic:
+      Value: /path
+      Reliability Policy: Reliable
+      Durability Policy: Volatile
+      Depth: 10
+    Line Style: Lines
+    Line Width: 0.03
+  - Class: rviz_default_plugins/TF
+    Name: TF
+    Enabled: true
   Tools:
-    - Class: rviz_default_plugins/Interact
-    - Class: rviz_default_plugins/MoveCamera
-    - Class: rviz_default_plugins/Select
+  - Class: rviz_default_plugins/Interact
+  - Class: rviz_default_plugins/MoveCamera
+  - Class: rviz_default_plugins/Select
   Views:
     Current:
       Class: rviz_default_plugins/Orbit
-      Distance: 15
-      Pitch: 0.6
+      Distance: 100.0
+      Pitch: 0.8
       Yaw: 0.8
+      Target Frame: <Fixed Frame>
+      Focal Point:
+        X: 20.0
+        Y: 0.0
+        Z: 0.0
 Window Geometry:
   Width: 1280
   Height: 800

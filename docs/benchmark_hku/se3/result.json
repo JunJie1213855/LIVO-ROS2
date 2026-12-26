@@ -1,0 +1,22 @@
+{
+  "algorithm": "se3",
+  "wall_s": 866.8793098269998,
+  "output_span_s": 202.1517777442932,
+  "odom_count": 3033,
+  "cloud_count": 500,
+  "peak_rss_mib": 4798.23046875,
+  "mean_rss_mib": 2500.112035891089,
+  "cpu_s": 1492.19,
+  "mean_frame_ms": 197.92033144806013,
+  "end_reason": "completed",
+  "cpu_affinity": [
+    0,
+    1
+  ],
+  "requested_duration": 202.227735207,
+  "finite_poses": true,
+  "last_processed_sensor_stamp": 1627807518.7732215,
+  "sensor_end_gap_s": 0.061055660247802734,
+  "reached_dataset_end_2s_tolerance": true,
+  "completion_audit": "end_reached"
+}

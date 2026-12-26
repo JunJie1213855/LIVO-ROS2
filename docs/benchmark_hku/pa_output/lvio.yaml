@@ -1,0 +1,81 @@
+imu:
+  ab_prior_std: 15000
+  abstd: 200
+  arw: 1.0
+  corrtime: 1.0
+  gb_prior_std: 1500
+  gbstd: 100
+  imudatarate: 200
+  vrw: 2.0
+is_make_outputdir: false
+is_use_visualization: true
+lidar:
+  downsample_size: 0.5
+  farthest_distance: 300
+  frame_rate: 10
+  is_save_pointcloud: false
+  is_use_frame_to_map: true
+  is_use_lidar: true
+  lidar_type: 1
+  nearest_distance: 0.5
+  plane_estimation_threshold: 0.1
+  point_filter_num: 3
+  q_b_l:
+    - 0.0
+    - 0.0
+    - 0.0
+    - 1.0
+  scan_line: 6
+  t_b_l:
+    - 0.04165
+    - 0.02326
+    - -0.0284
+  td_b_l: 0.0
+optimizer:
+  optimize_calculate_covariance: false
+  optimize_cam_extrinsic_accurate: true
+  optimize_estimate_cam_extrinsic: true
+  optimize_estimate_cam_td: true
+  optimize_estimate_lidar_extrinsic: true
+  optimize_estimate_lidar_td: true
+  optimize_lidar_extrinsic_accurate: true
+  optimize_point_to_plane_std: 0.1
+  optimize_reprojection_std: 1.5
+  optimize_window_size: 10
+outputpath: /home/ros/ros_ws/livo_ws/docs/benchmark_hku/pa_output
+ros:
+  bag_file: ""
+  image_topic: /camera/image_color/compressed
+  imu_topic: /benchmark/imu_si
+  is_read_bag: false
+  lidar_topic: /livox/lidar
+  use_compressed_image: true
+visual:
+  distortion:
+    - -0.108
+    - 0.105
+    - -0.00012872
+    - 5.7923e-05
+    - -0.0222
+  intrinsic:
+    - 863.4241
+    - 863.4171
+    - 640.6808
+    - 518.3392
+  is_use_lidar_depth: true
+  is_use_visual: true
+  q_b_c:
+    - -0.5037916177340693
+    - 0.5041114755094293
+    - -0.49642481573352404
+    - 0.4956087453672831
+  resolution:
+    - 1280
+    - 1024
+  t_b_c:
+    - 0.09181592375398
+    - 0.070671511346089
+    - -0.059641580288708
+  td_b_c: 0.0
+  track_aiding_source: 2
+  track_max_features: 200

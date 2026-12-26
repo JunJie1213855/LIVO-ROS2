@@ -1,0 +1,34 @@
+{
+  "algorithm": "lvi",
+  "wall_s": 212.89829281199854,
+  "bag_wall_s": 202.89678919499784,
+  "last_output_s": 202.692882542,
+  "output_span_s": 201.80052208900452,
+  "odom_count": 1010,
+  "cloud_count": 1010,
+  "peak_rss_mib": 552.0,
+  "mean_rss_mib": 501.2783940153302,
+  "cpu_s": 217.01999999999998,
+  "end_reason": "drained",
+  "exit_codes": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "cpu_affinity": [
+    0,
+    1
+  ],
+  "initial_acc_norm": 9.727817122978331,
+  "requested_duration": 202.227735207,
+  "finite_poses": true,
+  "last_processed_sensor_stamp": 1627807518.5004797,
+  "sensor_end_gap_s": 0.3337974548339844,
+  "reached_dataset_end_2s_tolerance": true,
+  "completion_audit": "end_reached"
+}

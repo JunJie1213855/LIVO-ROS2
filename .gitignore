@@ -28,3 +28,8 @@ __pycache__/
 # ---- 密钥：严禁入库 ----
 src/FAST-LIVO2-ROS2/FAST-LIVO2/maviss
 src/FAST-LIVO2-ROS2/FAST-LIVO2/maviss.pub
+
+# ---- 不入库的大型第三方文件 ----
+src/LVI-SAM/config/brief_k10L6.bin
+src/PA-LVIO/docker/libraries/opencv-4.12.0.tar.gz
+src/PA-LVIO/docker/libraries/opencv_contrib-4.12.0.tar.gz

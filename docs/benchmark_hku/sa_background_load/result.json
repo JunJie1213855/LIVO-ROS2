@@ -1,0 +1,22 @@
+{
+  "algorithm": "sa",
+  "wall_s": 147.54181965099997,
+  "bag_wall_s": null,
+  "last_output_s": 122.73984096700224,
+  "output_span_s": 121.87152767181396,
+  "odom_count": 95,
+  "cloud_count": 70,
+  "peak_rss_mib": 4078.63671875,
+  "mean_rss_mib": 1876.9815316751701,
+  "cpu_s": 216.41,
+  "end_reason": "memory_limit",
+  "exit_codes": [
+    null
+  ],
+  "cpu_affinity": [
+    0,
+    1
+  ],
+  "initial_acc_norm": 9.728562812085455,
+  "requested_duration": 202.227735207
+}

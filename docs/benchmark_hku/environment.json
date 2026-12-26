@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-26",
+  "dataset": "R3Live/hku_campus_seq_00",
+  "duration_s": 202.227735207,
+  "lidar_messages": 2022,
+  "image_messages": 3034,
+  "imu_messages": 41242,
+  "metadata_sha256": "db30aabf676f6d4ce86f79a5734cb4ede7f4085b499ebfb60e67146c5554caec",
+  "cpu": "Intel Core i7-10750H",
+  "cpu_affinity": [
+    0,
+    1
+  ],
+  "ram_gib": 15.49,
+  "platform": "Linux-6.8.0-134-generic-x86_64-with-glibc2.35",
+  "visualization": "offline Matplotlib; no RViz process",
+  "ros_mode": "1x replay followed by >=10 s observation, >=5 s no output; 65 s maximum extra budget",
+  "se3_mode": "unpaced offline reader; camera-time epochs; frontend only",
+  "memory_sampling": "sum of algorithm-process RSS every 1s; SE3 process RSS every 0.5s",
+  "memory_guard": "stop if system MemAvailable < 1 GiB or algorithm RSS > 5500 MiB",
+  "background_load": "Initial SA/PA trials coincided with a build in LIO-SLAM-ROS2; retained in *_background_load directories. Retests are sequential.",
+  "se3_affinity_note": "Main and later workers use 0-1; one BLAS thread created during imports retained 0-11. OMP_NUM_THREADS=2 and OPENBLAS_NUM_THREADS=2."
+}

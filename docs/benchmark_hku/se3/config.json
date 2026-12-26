@@ -1,0 +1,94 @@
+{
+  "acc_noise": 0.1,
+  "gyr_noise": 0.1,
+  "bg_noise": 0.0001,
+  "ba_noise": 0.0001,
+  "lidar_range_noise": 0.001,
+  "lidar_angle_noise": 0.01,
+  "lidar_range_noises": [],
+  "lidar_angle_noises": [],
+  "lidar_extrinsics": [],
+  "lidar_min_ranges": [],
+  "downsample_resolution": 0.5,
+  "downsample_centroid": false,
+  "downsample_target_inliers": 0,
+  "downsample_max_resolution": 0.5,
+  "downsample_start_resolution": 0.0,
+  "max_iter": 4,
+  "voxel_map_resolution": 1.0,
+  "voxel_map_max_layer": 2,
+  "voxel_map_layer_size": [
+    5,
+    5,
+    5,
+    5,
+    5
+  ],
+  "voxel_map_max_point_size": 1000,
+  "voxel_map_plane_thres": 0.01,
+  "voxel_map_plane_thres_start": 0.0,
+  "voxel_map_sliding_en": true,
+  "voxel_map_sliding_thresh": 8.0,
+  "voxel_map_half_size": 50,
+  "verbose": false,
+  "residual_floor": 0.0,
+  "deskew_cov_en": true,
+  "init_fl2": false,
+  "const_r": false,
+  "visual_en": true,
+  "visual": {
+    "patch_size": 8,
+    "pyramid_levels": 3,
+    "grid_size": 40,
+    "max_iter": 5,
+    "img_point_cov": 100.0,
+    "outlier_threshold": 1000.0,
+    "depth_continuous_thresh": 0.5,
+    "voxel_size": 0.5,
+    "max_obs": 30,
+    "max_view_angle_deg": 60.0,
+    "max_gyro_deg": 0.0,
+    "keep_cov": false,
+    "probe": false,
+    "pose_only": false,
+    "verbose": false
+  },
+  "cameras": [
+    {
+      "width": 1280,
+      "height": 1024,
+      "fx": 863.4241,
+      "fy": 863.4171,
+      "cx": 640.6808,
+      "cy": 518.3392,
+      "dist": [],
+      "fisheye": false,
+      "T_cam_imu": [
+        [
+          -0.00113207,
+          -0.9999999,
+          0.000504622,
+          0.0708054796543
+        ],
+        [
+          -0.0158688,
+          -0.000486594,
+          -0.999874,
+          -0.05814266790356
+        ],
+        [
+          0.999873,
+          -0.00113994,
+          -0.0158682,
+          -0.0926701523256
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  ]
+}

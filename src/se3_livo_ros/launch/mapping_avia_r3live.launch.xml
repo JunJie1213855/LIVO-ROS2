@@ -1,0 +1,5 @@
+<launch>
+  <node pkg="se3_livo_ros" exec="se3_hku_node" name="se3_livo" output="screen">
+    <param from="$(find-pkg-share se3_livo_ros)/config/r3live.yaml"/>
+  </node>
+</launch>

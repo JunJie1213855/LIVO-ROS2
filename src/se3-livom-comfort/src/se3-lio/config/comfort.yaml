@@ -1,0 +1,53 @@
+# COMFORT (GrandTour): LIO values copied from FAST-LIVO2 src/FAST-LIVO2/config/GrandTour.yaml.
+# extrinsic (t_exts/q_exts) is filled per mission by tools/se3lio_run.py from calib.json T_imu_lidar.
+sensors:
+  imu:
+    acc_cov: 0.5
+    gyr_cov: 0.01
+    b_acc_cov: 0.0001
+    b_gyr_cov: 0.0001
+
+  lidar:
+    min_range: [0.6, 0.8]   # [Hesai, Livox]: preprocess.blind 0.6, Livox body cut 0.8 (same as merge_livox.py). Per-LiDAR only in core merging (--lidar multi); the .bin path uses the first value
+    point_filter_num: 1
+    # [Hesai XT32, Livox Mid-360]: ring 200 of the merged scan is Livox (idx 1). FL2 uses dept_err 0.02 and beam_err 0.05 for both.
+    # The Hesai datasheet 0.005 cannot be used: the correspondence gate (3 sigma) narrows and CON-3 Hesai-only drifts to 9.3 cm (2026-09-14).
+    # Livox follows its datasheet (<= 0.02 @ 10 m, < 0.15 deg).
+    range_cov: [0.02, 0.02]    # m
+    angle_cov: [0.05, 0.15]    # deg
+
+downsample:
+  resolution: 0.5           # fixed point-cloud voxel size, m
+  target_inliers: 0         # disable adaptive resolution
+  max_resolution: 0.5
+  start_resolution: 0.5     # use the same size during initialization
+
+max_iter: 5                 # lio.max_iterations
+
+voxel_map:
+  resolution: 0.4           # lio.voxel_size
+  max_layer: 2
+  layer_size: [5, 5, 5, 5, 5]   # lio.layer_init_num
+  max_point_size: 100       # lio.max_points_num
+  plane_threshold: 0.001    # lio.min_eigen_value is 1e-4. se3-lio downsamples real points (FL2 uses VoxelGrid centroids), so noise is larger and the threshold must rise to pick the same planes (ARC-1 A/B 2026-09-14)
+
+  map_sliding_en: false
+  sliding_thresh: 8.0
+  half_map_size: 100
+
+# Floor of the point-to-plane residual variance. FL2 uses R_inv = 1/(0.001 + sigma) (voxel_map.cpp); the se3-lio original is 0.
+# ARC-3 2.07->1.58, HEAP-1 1.78->1.12 cm (code A/B 2026-09-14); deskew covariance and initialization had no effect.
+residual_floor: 0.001
+
+# Camera (FAST-LIVO2-style sparse-direct photometric update). On by default; run_se3lio.sh --lio-only turns it off, then no images are read and the LiDAR update path is unchanged.
+# Image stamps are the epoch boundaries, and the camera is filled from calib.json K, D and T_cam_lidar.
+# Values follow GrandTour.yaml vio:. grid_size follows the FL2 rule (grid_size <= 10 -> height/17) = 1080/17.
+# Exposure estimation (exposure_estimate_en) is not implemented. raycast and inverse composition are off in FL2 too.
+visual:
+  enable: true
+  max_iter: 5               # vio.max_iterations
+  outlier_threshold: 500    # vio.outlier_threshold
+  img_point_cov: 10000      # vio.img_point_cov is 1000. That weight loses everywhere on Val (+0.2-0.4 cm), so it is lowered to 1/10 (2026-09-16)
+  patch_size: 8             # vio.patch_size
+  pyramid_levels: 4         # vio.patch_pyrimid_level
+  grid_size: 63             # 1080/17

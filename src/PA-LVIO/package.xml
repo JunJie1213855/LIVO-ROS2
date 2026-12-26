@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>pa_lvio</name><version>1.0.0</version><description>PA-LVIO ROS 2 Humble interface</description>
+  <maintainer email="thl@whu.edu.cn">hailiang</maintainer><license>GPLv3</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>rclcpp</depend><depend>cv_bridge</depend><depend>sensor_msgs</depend><depend>nav_msgs</depend>
+  <depend>geometry_msgs</depend><depend>pcl_conversions</depend><depend>livox_ros_driver2</depend>
+  <depend>rosbag2_cpp</depend><depend>libceres-dev</depend><depend>libopencv-dev</depend>
+  <depend>libyaml-cpp-dev</depend><depend>eigen</depend><depend>libpcl-all-dev</depend>
+  <depend>libtbb-dev</depend><depend>libabsl-dev</depend>
+  <exec_depend>launch_ros</exec_depend><exec_depend>launch</exec_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

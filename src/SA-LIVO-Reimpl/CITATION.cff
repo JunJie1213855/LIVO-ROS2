@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this reproduction in research, please cite the SA-LIVO paper and link this repository."
+title: "SA-LIVO (ROS2) - independent reproduction and engineering extension"
+abstract: "Paper-guided independent implementation and engineering extension of SA-LIVO, built on the FAST-LIVO2 ROS2 code base; not the authors' official implementation."
+keywords:
+  - SLAM
+  - LiDAR-inertial-visual odometry
+  - degeneracy handling
+  - InEKF
+license: GPL-2.0-only
+preferred-citation:
+  type: article
+  title: "SA-LIVO: Efficient LiDAR-Inertial-Visual Odometry with Subspace-Aware Degeneracy Handling"
+  authors:
+    - family-names: Cao
+      given-names: Yinong
+    - family-names: He
+      given-names: Xin
+    - family-names: Zhu
+      given-names: Shouzheng
+    - family-names: Wang
+      given-names: Senyuan
+    - family-names: Jiang
+      given-names: Changhui
+    - family-names: Zhang
+      given-names: Chenyang
+    - family-names: He
+      given-names: Pingfeng
+    - family-names: Wang
+      given-names: Tingwei
+    - family-names: Chen
+      given-names: Yuwei
+    - family-names: Liu
+      given-names: Shijie
+    - family-names: Li
+      given-names: Chunlai
+    - family-names: Huang
+      given-names: Genghua
+    - family-names: Wang
+      given-names: Jianyu
+  year: 2026
+  url: "https://arxiv.org/abs/2606.25699"
+  notes: "Public preprint arXiv:2606.25699v2, 6 August 2026; publication not claimed"

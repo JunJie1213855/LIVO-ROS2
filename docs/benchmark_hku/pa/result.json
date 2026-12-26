@@ -1,0 +1,26 @@
+{
+  "algorithm": "pa",
+  "wall_s": 118.96022402000017,
+  "bag_wall_s": null,
+  "last_output_s": 117.08220161999998,
+  "output_span_s": 108.9326741695404,
+  "odom_count": 177,
+  "cloud_count": 181,
+  "peak_rss_mib": 5555.125,
+  "mean_rss_mib": 2478.5138852415967,
+  "cpu_s": 180.14000000000001,
+  "end_reason": "memory_limit",
+  "exit_codes": [
+    null
+  ],
+  "cpu_affinity": [
+    0,
+    1
+  ],
+  "initial_acc_norm": 9.726542191467647,
+  "requested_duration": 202.227735207,
+  "last_processed_sensor_stamp": 1627807393.702234,
+  "sensor_end_gap_s": 125.13204312324524,
+  "reached_dataset_end_2s_tolerance": false,
+  "completion_audit": "partial_processing"
+}

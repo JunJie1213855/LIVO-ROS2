@@ -1,0 +1,22 @@
+/**:
+  ros__parameters:
+    imu_topic: /livox/imu
+    lidar_topic: /livox/lidar
+    image_topic: /camera/image_color/compressed
+    downsample_resolution: 0.5
+    min_range: 0.8
+    max_images: 30
+    max_scans: 200
+    max_imu: 8000
+    max_path_poses: 10000
+    cloud_publish_stride: 4
+    camera_width: 1280
+    camera_height: 1024
+    camera_intrinsics: [863.4241, 863.4171, 640.6808, 518.3392]
+    camera_distortion: [-0.1080, 0.1050, -0.00012872, 0.000057923, -0.0222]
+    # sensor->IMU and sensor->camera, same R3Live calibration as FAST-LIVO2.
+    lidar_to_imu_translation: [0.04165, 0.02326, -0.0284]
+    lidar_to_camera_rotation: [-0.00113207, -0.9999999, 0.000504622,
+                               -0.0158688, -0.000486594, -0.999874,
+                               0.999873, -0.00113994, -0.0158682]
+    lidar_to_camera_translation: [0.0474840, -0.0304185, -0.0506013]

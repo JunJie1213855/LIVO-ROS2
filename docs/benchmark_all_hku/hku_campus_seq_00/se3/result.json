@@ -1,0 +1,35 @@
+{
+  "algorithm": "se3",
+  "wall_s": 218.11868097700062,
+  "bag_wall_s": 202.88083951299632,
+  "last_output_s": 213.11685820599814,
+  "output_span_s": 201.99958682060242,
+  "odom_count": 590,
+  "cloud_count": 590,
+  "peak_rss_mib": 1524.91015625,
+  "mean_rss_mib": 1250.3706617223502,
+  "cpu_s": 347.89,
+  "end_reason": "drained",
+  "exit_codes": [
+    null
+  ],
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "initial_acc_norm": 9.72686128722815,
+  "requested_duration": 202.227735207,
+  "rviz_enabled": true,
+  "sequence": "hku_campus_seq_00",
+  "protocol": "ros2_launch_plus_1x_bag"
+}

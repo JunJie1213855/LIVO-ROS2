@@ -1,0 +1,1 @@
+完整在线运行的 result.json、resources.csv、trajectory.csv 与 cloud.npz 已保留。后续取消的 RX 队列试验覆盖了原 launch.log，该额外试验日志已移至 ../../interrupted_se3_rx_trial/，不用于最终表。联合调用平均耗时取自覆盖发生前已生成的 README 值，保存在 preserved_timing.json；未重建原始日志。
